@@ -4,7 +4,7 @@ register: brand
 
 ## Product purpose
 
-**Everything happening in your ilaka, in one place.** (Source of truth: The Ilaka Bible, internal.)
+**You handle the community. We handle the business.** Ilaka is the *organiser OS*: a CRM for tutors, teachers, workshop hosts, clubs and anyone who brings people together, so they can spend their time on their craft. Umbrella line from The Ilaka Bible: *Everything happening in your ilaka, in one place.*
 
 Ilaka is a two-sided platform for the *mohalla economy*: the tutors, yoga teachers, studios,
 run clubs, art workshops, bootcamps and trek groups that make a neighbourhood come alive.
