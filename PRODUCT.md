@@ -4,20 +4,27 @@ register: brand
 
 ## Product purpose
 
-Ilaka is a hyperlocal community, events, and class platform for India. It is two-sided:
-**organisers** (independent tutors, coaches, studios, event hosts) list their classes and
-events, and **neighbours** discover what is happening minutes from home, register, and pay in
-the app, with a QR ticket at the door. Free for neighbours; organisers pay a small commission
-only when they actually get paid.
+**Everything happening in your ilaka, in one place.** (Source of truth: The Ilaka Bible, internal.)
 
-The name *ilaka* is the Hindi/Urdu word for **neighbourhood** or **territory**, the few
-streets you actually live in.
+Ilaka is a two-sided platform for the *mohalla economy*: the tutors, yoga teachers, studios,
+run clubs, art workshops, bootcamps and trek groups that make a neighbourhood come alive.
 
-**This site is a pre-launch / waitlist landing.** The app is under construction and the beta
-launches hyperlocal in **Sainikpuri, Hyderabad**, then expands neighbourhood by neighbourhood.
-The site's job: explain both sides of Ilaka clearly, make it feel energetic and close-by, and
-capture waitlist signups with enough signal (organiser vs. neighbour) to tell the founders who
-is showing up.
+- **For organisers**, Ilaka is the business back office they never had: listings, bookings,
+  students, payment tracking, reminders, attendance and analytics in one CRM. They focus on
+  their craft; Ilaka handles the business side. Every organiser gets 3 months free, then
+  Essential or Premium. No transaction fee on recurring classes and tuition.
+- **For neighbours**, Ilaka is how you discover what is on nearby, trust who is running it
+  (Verified by Ilaka), and book in a few taps, with a QR ticket at the door.
+
+The name *ilaka* is the Hindi/Urdu word for **neighbourhood** or **territory**.
+
+**Phase 1 (now): the CRM is the product.** Closed beta in Sainikpuri, Hyderabad, expanding to
+AS Rao Nagar, Neredmet, Kapra and Defence Colony. Payments go directly to organisers (cash or
+UPI); Ilaka records them. **Phase 2 (later): Capture**, the territory game with leaderboards.
+The site may tease it as "coming next" but must not present it as live.
+
+The site's job: explain both sides clearly, feel energetic and close-by, and capture waitlist
+signups with enough signal (organiser vs. neighbour) to tell the founders who is showing up.
 
 ## Users
 
@@ -50,8 +57,8 @@ editorial-magazine display-serif-and-italic reflex.
 - **Design IS the product here.** The confidence and warmth of the page is the pitch.
 - **Two sides, one neighbourhood.** Every fold makes clear this serves both organisers and
   neighbours; the role toggle is the spine of the ask.
-- Honest about status: the app is being built and starts in Sainikpuri. Framed as an
+- Honest about status: closed beta in Sainikpuri; online ticket payments and the game come later. Framed as an
   invitation and an early-access offer, not an apology.
-- Free-for-neighbours is a headline value, not fine print.
+- Free-for-neighbours (to browse and sign up) and 3-months-free-for-organisers are headline values, not fine print.
 - Every claim maps to something real in the product (discovery, in-app registration + payment,
   QR tickets, following organisers). No invented features.
