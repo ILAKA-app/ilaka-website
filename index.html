@@ -34,7 +34,7 @@
   /* ============================================================
      ILAKA landing. The opening is the "problem" story from the
      Instagram launch kit (post 3), rebuilt as live HTML.
-     Palette:  paper #FBF2E4 · stock #FFFBF3 · ink #1C1710
+     Palette:  paper #FFFFFF, stock #F4F4F4, ink #1C1710
                marigold #FF7A1F (the only accent) · error #E63B60
      Type:     Bricolage Grotesque 800 (display) · Plus Jakarta Sans (body)
                Darker Grotesque 900 (ticket lettering only)
@@ -49,10 +49,10 @@
   @font-face{font-family:'Darker Grotesque';src:url(assets/fonts/darker-grotesque-900.woff2) format('woff2');font-weight:900;font-style:normal;font-display:swap}
 
   :root{
-    --paper:#FBF2E4; --card:#FFFBF3; --ink:#1C1710; --accent:#FF7A1F;
+    --paper:#FFFFFF; --card:#F4F4F4; --ink:#1C1710; --accent:#FF7A1F;
     --accent-dark:#B24A00; --on-accent:#7A2E00; --err:#E63B60;
     --ink-75:rgba(28,23,16,.75); --ink-68:rgba(28,23,16,.68); --ink-62:rgba(28,23,16,.62);
-    --paper-82:rgba(251,242,228,.82); --paper-72:rgba(251,242,228,.72); --paper-60:rgba(251,242,228,.6);
+    --paper-82:rgba(255,255,255,.82); --paper-72:rgba(255,255,255,.72); --paper-60:rgba(255,255,255,.6);
     --display:'Bricolage Grotesque',system-ui,sans-serif;
     --body:'Plus Jakarta Sans',system-ui,sans-serif;
     --stock:'Darker Grotesque',system-ui,sans-serif;
@@ -74,19 +74,12 @@
   .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--accent);color:var(--ink);padding:10px 16px;border:2.5px solid var(--ink);border-radius:100px;font-weight:700}
   .skip:focus{left:12px}
 
-  /* grounds + the one texture: an ink dot grid */
-  .g-paper{background-color:var(--paper);background-image:radial-gradient(rgba(28,23,16,.09) 1.6px,transparent 1.6px);background-size:24px 24px}
+  /* grounds: flat colour, no texture */
+  .g-paper{background-color:var(--paper)}
   .g-ink{background:var(--ink);color:var(--paper)}
-  .g-ink.dots{background-image:radial-gradient(rgba(251,242,228,.07) 1.6px,transparent 1.6px);background-size:24px 24px}
-  .g-accent{background-color:var(--accent);background-image:radial-gradient(rgba(28,23,16,.12) 1.8px,transparent 1.8px);background-size:26px 26px}
+  .g-accent{background-color:var(--accent)}
 
   /* type pieces */
-  .kicker{display:inline-flex;align-items:center;gap:10px;font:800 13px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase}
-  .kicker::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--accent);border:2.5px solid currentColor;flex:none}
-  .g-ink .kicker{color:var(--accent)}
-  .g-ink .kicker::before{border-color:var(--accent)}
-  .serial{font:900 19px/1 var(--stock);letter-spacing:.08em;color:var(--ink-62)}
-  .g-ink .serial{color:var(--paper-60)}
   .lead{font:500 clamp(17px,1.6vw,20px)/1.55 var(--body);color:var(--ink-75);max-width:540px}
   .g-ink .lead{color:var(--paper-72)}
   .muted{color:var(--ink-68)}
@@ -109,7 +102,7 @@
   .g-ink .btn.accent,.on-ink .btn.accent{box-shadow:4px 4px 0 var(--paper)}
   .g-ink .btn.accent:hover,.on-ink .btn.accent:hover{box-shadow:6px 6px 0 var(--paper)}
   .btn.ghost{background:transparent;color:inherit;border-color:currentColor}
-  .btn.ghost:hover{background:rgba(251,242,228,.08)}
+  .btn.ghost:hover{background:rgba(255,255,255,.08)}
   .btn.ink{background:var(--ink);color:var(--paper);box-shadow:4px 4px 0 var(--card)}
   .btn.ink:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--card)}
 
@@ -134,7 +127,7 @@
   /* ---------- 1/4 hero: forty WhatsApp groups ---------- */
   .hero{position:relative;overflow:hidden;padding:clamp(40px,6vw,88px) var(--gut) clamp(48px,6vw,96px)}
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
-  .hero h1{font-size:clamp(44px,5.8vw,84px);line-height:.95;margin:22px 0 24px;color:var(--paper)}
+  .hero h1{font-size:clamp(40px,5vw,68px);line-height:.95;margin:22px 0 24px;color:var(--paper)}
   .hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
   .hero .note{margin-top:20px;font:600 14px/1.4 var(--body);color:var(--paper-60)}
   .pile{position:relative;container-type:inline-size;width:100%;max-width:620px;aspect-ratio:1/1;margin:0 0 0 auto;padding:0}
@@ -174,7 +167,7 @@
   .role-btn{padding:10px 16px;border-radius:100px;cursor:pointer;font-size:14px;background:var(--card);color:var(--ink);border:2.5px solid rgba(28,23,16,.25);
     font-weight:600;transition:background .12s ease,border-color .12s ease}
   .role-btn.is-active{background:var(--accent);border-color:var(--ink);font-weight:700}
-  .on-ink .role-btn{background:transparent;color:var(--paper);border-color:rgba(251,242,228,.35)}
+  .on-ink .role-btn{background:transparent;color:var(--paper);border-color:rgba(255,255,255,.35)}
   .on-ink .role-btn.is-active{background:var(--accent);color:var(--ink);border-color:var(--accent)}
   .wl-form{display:flex;gap:10px;flex-wrap:wrap}
   .wl-email{flex:1 1 220px;min-width:0;padding:14px 18px;border:2.5px solid var(--ink);border-radius:12px;font:500 16px var(--body);background:var(--card);color:var(--ink)}
@@ -201,8 +194,6 @@
   .tkt.is-drawn{background:none;border-color:transparent;box-shadow:none}
   .tkt.is-drawn .seg + .seg{border-left-color:transparent;border-top-color:transparent}
   .tkt > svg.t-shape{position:absolute;left:0;top:0;overflow:visible;z-index:0;pointer-events:none}
-  .seg .no{font:900 clamp(64px,7vw,96px)/.8 var(--stock);letter-spacing:-0.01em}
-  .seg .eb{font:900 13px/1 var(--stock);letter-spacing:.32em;color:var(--ink-62);margin:22px 0 10px}
   .seg h3{font-size:clamp(24px,2.4vw,32px);line-height:1.02}
   .seg p{font:500 15.5px/1.5 var(--body);color:var(--ink-68);margin-top:10px;max-width:300px}
   .how .after{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;margin-top:40px}
@@ -211,24 +202,21 @@
   @media (max-width:820px){
     .tkt{grid-template-columns:1fr}
     .tkt .seg + .seg{border-left:none;border-top:3px dashed var(--accent)}
-    .tkt .seg{display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:start}
-    .tkt .seg .no{grid-row:span 3;font-size:64px;padding-top:4px}
-    .seg .eb{margin-top:2px}
   }
 
   /* ---------- for organisers ---------- */
   .org .wrap.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
   .org h2{color:var(--paper)}
-  .print{position:relative;background:var(--card);padding:12px;border:3px solid var(--ink);border-radius:14px;box-shadow:10px 10px 0 rgba(251,242,228,.92);transform:rotate(1.5deg)}
+  .print{position:relative;background:var(--card);padding:12px;border:3px solid var(--ink);border-radius:14px;box-shadow:10px 10px 0 rgba(255,255,255,.92);transform:rotate(1.5deg)}
   .print img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:70% 60%;border:2.5px solid var(--ink);border-radius:6px}
   .print figcaption{font:800 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-62);padding:10px 2px 0}
-  .tape{position:absolute;width:110px;height:34px;background:rgba(255,251,243,.8);z-index:2;
+  .tape{position:absolute;width:110px;height:34px;background:rgba(244,244,244,.8);z-index:2;
     clip-path:polygon(0 8%,4% 0,9% 10%,14% 0,100% 0,96% 12%,100% 26%,95% 40%,100% 58%,96% 74%,100% 88%,97% 100%,0 100%,3% 86%,0 70%,4% 52%,0 36%,4% 20%)}
-  .feats{list-style:none;padding:0;margin:clamp(28px,4vw,40px) 0 0;display:grid;gap:0;border-top:2px solid rgba(251,242,228,.18)}
-  .feats li{display:grid;grid-template-columns:22px 1fr;gap:14px;padding:16px 0;border-bottom:2px solid rgba(251,242,228,.18);font:500 16.5px/1.5 var(--body);color:var(--paper-72)}
+  .feats{list-style:none;padding:0;margin:clamp(28px,4vw,40px) 0 0;display:grid;gap:0;border-top:2px solid rgba(255,255,255,.18)}
+  .feats li{display:grid;grid-template-columns:22px 1fr;gap:14px;padding:16px 0;border-bottom:2px solid rgba(255,255,255,.18);font:500 16.5px/1.5 var(--body);color:var(--paper-72)}
   .feats li::before{content:"";width:12px;height:12px;margin-top:6px;border-radius:50%;background:var(--accent)}
   .feats b{color:var(--paper);font-weight:700}
-  .wanted{position:relative;margin-top:clamp(48px,6vw,80px);background:var(--card);color:var(--ink);border:3px solid var(--ink);border-radius:10px;box-shadow:10px 10px 0 rgba(251,242,228,.92);
+  .wanted{position:relative;margin-top:clamp(48px,6vw,80px);background:var(--card);color:var(--ink);border:3px solid var(--ink);border-radius:10px;box-shadow:10px 10px 0 rgba(255,255,255,.92);
     padding:clamp(26px,4vw,48px);transform:rotate(-.6deg);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(18px,3vw,40px);align-items:center}
   .wanted .w{font:800 clamp(40px,5vw,72px)/.86 var(--display);font-variation-settings:'opsz' 96;letter-spacing:-0.025em}
   .wanted .n{font:800 clamp(110px,13vw,190px)/.8 var(--display);font-variation-settings:'opsz' 96;letter-spacing:-0.04em;color:var(--accent);
@@ -263,7 +251,7 @@
   /* ---------- FAQ ---------- */
   .faq .wrap{max-width:820px}
   .faq h2{color:var(--paper)}
-  .faq-item{border-bottom:2px solid rgba(251,242,228,.18);padding:22px 0}
+  .faq-item{border-bottom:2px solid rgba(255,255,255,.18);padding:22px 0}
   .faq-item:last-child{border-bottom:none}
   .faq-q{width:100%;background:none;border:none;color:var(--paper);display:flex;justify-content:space-between;align-items:center;gap:16px;font:700 19px/1.3 var(--display);
     font-variation-settings:'opsz' 24;cursor:pointer;padding:0;text-align:left}
@@ -280,14 +268,14 @@
 
   /* ---------- footer ---------- */
   footer{background:var(--ink);color:var(--paper-72);padding:56px var(--gut) 28px}
-  footer .top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid rgba(251,242,228,.15)}
+  footer .top{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.15)}
   footer .about{flex:1 1 240px;max-width:320px}
   footer .about .wm{font-size:28px;color:var(--paper);margin-bottom:12px;--hole:var(--ink)}
   footer .about p{font-size:14px;line-height:1.6;color:var(--paper-60)}
   footer .col{display:flex;flex-direction:column;gap:10px;font-size:14px}
   footer .col b{color:var(--paper);margin-bottom:4px}
   footer .col a:hover{color:var(--accent)}
-  footer .base{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:rgba(251,242,228,.5)}
+  footer .base{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:rgba(255,255,255,.5)}
 
   /* ---------- small screens ---------- */
   @media (max-width:900px){
@@ -446,7 +434,7 @@
 <!-- ===================== NAV ===================== -->
 <header class="nav">
   <div class="wrap">
-    <a href="#main" aria-label="Ilaka, home"><img src="assets/wordmark-ink-on-paper.png" alt="Ilaka" class="wm-logo"></a>
+    <a href="#main" class="wm" aria-label="Ilaka, home">ilaka<span class="ring" aria-hidden="true"></span></a>
     <nav class="links" aria-label="Main">
       <a href="#how-it-works">How it works</a>
       <a href="#organisers">For organisers</a>
@@ -460,11 +448,10 @@
 <main id="main">
 
   <!-- ===================== 1/4 · HERO ===================== -->
-  <section id="hero" class="hero g-ink dots" aria-labelledby="hero-title">
+  <section id="hero" class="hero g-ink" aria-labelledby="hero-title">
     <div class="wrap">
       <div class="copy">
-        <span class="kicker">Sainikpuri · Hyderabad</span>
-        <h1 id="hero-title">Forty WhatsApp<br>groups.<br>One yoga class.</h1>
+        <h1 id="hero-title">Every class near you, lost in WhatsApp groups.</h1>
         <p class="lead">That’s how most neighbourhoods find out what’s on. Ilaka puts it on one page, starting in Sainikpuri.</p>
         <div class="ctas">
           <a href="#join" class="btn accent">Join the waitlist</a>
@@ -491,7 +478,6 @@
     <section class="panel g-paper" aria-labelledby="p2">
       <div class="wrap">
         <div class="copy">
-          <span class="serial">N° 0002 · 2/4</span>
           <h2 id="p2">Posters on lamp posts.</h2>
           <p class="say">Taped up on Tuesday. Rained off by Thursday.<span>If you didn’t walk past that pole, you never knew.</span></p>
         </div>
@@ -508,30 +494,30 @@
             <!-- tuition poster, torn at the bottom -->
             <g transform="translate(305 140) rotate(6)">
               <polygon points="7,7 227,7 227,190 213,202 219,216 199,224 203,240 177,234 167,254 145,242 129,250 107,236 87,248 67,236 47,244 7,230" fill="#1C1710"/>
-              <polygon points="0,0 220,0 220,183 206,195 212,209 192,217 196,233 170,227 160,247 138,235 122,243 100,229 80,241 60,229 40,237 0,223" fill="#FFFBF3" stroke="#1C1710" stroke-width="4" stroke-linejoin="round"/>
+              <polygon points="0,0 220,0 220,183 206,195 212,209 192,217 196,233 170,227 160,247 138,235 122,243 100,229 80,241 60,229 40,237 0,223" fill="#F4F4F4" stroke="#1C1710" stroke-width="4" stroke-linejoin="round"/>
               <text x="20" y="54" font-family="Bricolage Grotesque" font-weight="800" font-size="42" fill="#1C1710">TUITION</text>
               <text x="20" y="94" font-family="Bricolage Grotesque" font-weight="800" font-size="34" fill="#1C1710">CLASS 6–10</text>
-              <text x="20" y="134" font-family="Plus Jakarta Sans" font-weight="700" font-size="18" fill="#1C1710">Maths · Science</text>
+              <text x="20" y="134" font-family="Plus Jakarta Sans" font-weight="700" font-size="18" fill="#1C1710">Maths and Science</text>
               <text x="20" y="160" font-family="Plus Jakarta Sans" font-weight="700" font-size="18" fill="#1C1710">Evening batch</text>
             </g>
             <!-- yoga poster, tear-off tabs half gone -->
             <g transform="translate(36 214) rotate(-4)">
               <rect x="7" y="7" width="250" height="218" fill="#1C1710"/>
-              <rect x="0" y="0" width="250" height="218" fill="#FFFBF3" stroke="#1C1710" stroke-width="4"/>
+              <rect x="0" y="0" width="250" height="218" fill="#F4F4F4" stroke="#1C1710" stroke-width="4"/>
               <text x="20" y="64" font-family="Bricolage Grotesque" font-weight="800" font-size="52" fill="#1C1710">YOGA</text>
               <text x="20" y="118" font-family="Bricolage Grotesque" font-weight="800" font-size="52" fill="#1C1710">CLASSES</text>
-              <text x="20" y="160" font-family="Plus Jakarta Sans" font-weight="700" font-size="18" fill="#1C1710">Mon–Sat · 6 AM</text>
+              <text x="20" y="160" font-family="Plus Jakarta Sans" font-weight="700" font-size="18" fill="#1C1710">Mon–Sat, 6 AM</text>
               <text x="20" y="188" font-family="Plus Jakarta Sans" font-weight="700" font-size="18" fill="#1C1710">Near the park gate</text>
-              <g fill="#FFFBF3" stroke="#1C1710" stroke-width="3" stroke-dasharray="6 5"><rect x="0.0" y="218" width="41.7" height="100"/><rect x="83.3" y="218" width="41.7" height="100"/><rect x="125.0" y="218" width="41.7" height="100"/><rect x="208.3" y="218" width="41.7" height="100"/></g>
+              <g fill="#F4F4F4" stroke="#1C1710" stroke-width="3" stroke-dasharray="6 5"><rect x="0.0" y="218" width="41.7" height="100"/><rect x="83.3" y="218" width="41.7" height="100"/><rect x="125.0" y="218" width="41.7" height="100"/><rect x="208.3" y="218" width="41.7" height="100"/></g>
               <g font-family="Darker Grotesque" font-weight="900" font-size="15" fill="#1C1710" letter-spacing="1"><text transform="translate(27.0 310) rotate(-90)">9XXXX XXXXX</text><text transform="translate(110.3 310) rotate(-90)">9XXXX XXXXX</text><text transform="translate(152.0 310) rotate(-90)">9XXXX XXXXX</text><text transform="translate(235.3 310) rotate(-90)">9XXXX XXXXX</text></g>
             </g>
-            <rect x="82" y="196" width="104" height="30" fill="rgba(255,251,243,.85)" transform="rotate(-8 134 211)"/>
+            <rect x="82" y="196" width="104" height="30" fill="rgba(244,244,244,.85)" transform="rotate(-8 134 211)"/>
             <!-- guitar poster, ripped on the right -->
             <g transform="translate(196 470) rotate(3)">
               <polygon points="7,7 247,7 239,31 253,53 241,77 251,105 7,105" fill="#1C1710"/>
-              <polygon points="0,0 240,0 232,24 246,46 234,70 244,98 0,98" fill="#FFFBF3" stroke="#1C1710" stroke-width="4" stroke-linejoin="round"/>
+              <polygon points="0,0 240,0 232,24 246,46 234,70 244,98 0,98" fill="#F4F4F4" stroke="#1C1710" stroke-width="4" stroke-linejoin="round"/>
               <text x="20" y="46" font-family="Bricolage Grotesque" font-weight="800" font-size="36" fill="#1C1710">GUITAR</text>
-              <text x="20" y="78" font-family="Plus Jakarta Sans" font-weight="700" font-size="18" fill="#1C1710">Weekend · beginners</text>
+              <text x="20" y="78" font-family="Plus Jakarta Sans" font-weight="700" font-size="18" fill="#1C1710">Weekend beginners</text>
             </g>
           </svg>
         </div>
@@ -541,15 +527,14 @@
     <section class="panel flip g-paper" aria-labelledby="p3">
       <div class="wrap">
         <div class="copy">
-          <span class="serial">N° 0003 · 3/4</span>
-          <h2 id="p3">Missed forwards.</h2>
+          <h2 id="p3">Forwards that reach you too late.</h2>
           <p class="say">You saw it on Sunday.<span>The class was Saturday.</span></p>
         </div>
         <ul class="feed" aria-label="A forwarded message, buried">
           <li class="slip"><small>Forwarded</small>Pottery batch full, waitlist only</li>
           <li class="slip"><small>Forwarded</small>Guitar class moved to Sunday</li>
           <li class="slip"><small>Forwarded</small>Tuition fees revised from Nov</li>
-          <li class="slip accent key"><small>Forwarded many times</small>Sunrise yoga at the park gate. Sat, 6:30 AM. Mats provided.<span class="seen">Seen Sun · 9:12 PM</span></li>
+          <li class="slip accent key"><small>Forwarded many times</small>Sunrise yoga at the park gate. Sat, 6:30 AM. Mats provided.<span class="seen">Seen Sun, 9:12 PM</span></li>
         </ul>
       </div>
     </section>
@@ -557,9 +542,8 @@
     <section class="panel g-paper" aria-labelledby="p4">
       <div class="wrap">
         <div class="copy">
-          <span class="serial">N° 0004 · 4/4</span>
-          <h2 id="p4">“Who’s coming?”</h2>
-          <p class="say">Three maybes and a +1.<span>That’s not a headcount.</span></p>
+          <h2 id="p4">Nobody knows who’s coming.</h2>
+          <p class="say">You asked the group and got three maybes and a +1.<span>That’s not a headcount.</span></p>
         </div>
         <ul class="replies" aria-label="Replies">
           <li class="slip" style="--r:-4deg">Maybe</li>
@@ -599,13 +583,12 @@
   <section id="how-it-works" class="band how g-paper" aria-labelledby="how-title">
     <div class="wrap">
       <div class="head">
-        <span class="kicker">How it works</span>
-        <h2 id="how-title">Three steps.<br>No group chat.</h2>
+        <h2 id="how-title">From finding a class to walking in, without a group chat.</h2>
       </div>
       <ol class="tkt" style="list-style:none;margin:0;padding:0">
-        <li class="seg"><div class="no" aria-hidden="true">01</div><div class="eb" aria-hidden="true">ADMIT ONE</div><h3>Find it nearby.</h3><p>Classes and events in your neighbourhood, by category.</p></li>
-        <li class="seg"><div class="no" aria-hidden="true">02</div><div class="eb" aria-hidden="true">ADMIT ONE</div><h3>Register free.</h3><p>One tap. Free for neighbours.</p></li>
-        <li class="seg"><div class="no" aria-hidden="true">03</div><div class="eb" aria-hidden="true">ADMIT ONE</div><h3>Show your ticket at the door.</h3><p>A QR on your phone. Nothing to print.</p></li>
+        <li class="seg"><h3>Find it nearby.</h3><p>Classes and events in your neighbourhood, by category.</p></li>
+        <li class="seg"><h3>Register for free.</h3><p>It takes one tap, and it costs neighbours nothing.</p></li>
+        <li class="seg"><h3>Show your ticket at the door.</h3><p>You get a QR code on your phone, so there’s nothing to print.</p></li>
       </ol>
       <div class="after">
         <p>No app to download. Ilaka works in your phone’s browser, and every listing has a link you can share.</p>
@@ -613,17 +596,14 @@
           <defs>
             <filter id="press-a" x="-10%" y="-10%" width="120%" height="120%">
               <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="warp"/>
-              <feDisplacementMap in="SourceGraphic" in2="warp" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="rough"/>
-              <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="10" result="grain"/>
-              <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3.2 2.55" result="mask"/>
-              <feComposite in="rough" in2="mask" operator="in"/>
+              <feDisplacementMap in="SourceGraphic" in2="warp" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
             </filter>
             <path id="ring-a" d="M100,100 m-77,0 a77,77 0 1,1 154,0 a77,77 0 1,1 -154,0"/>
           </defs>
           <g filter="url(#press-a)" fill="#1C1710" stroke="#1C1710">
             <circle cx="100" cy="100" r="93" fill="none" stroke-width="7"/>
             <circle cx="100" cy="100" r="62" fill="none" stroke-width="3" stroke-dasharray="7 5"/>
-            <text font-family="Darker Grotesque" font-weight="900" font-size="19" letter-spacing="3.2" stroke="none"><textPath href="#ring-a" textLength="476" lengthAdjust="spacing">GOING · ADMIT ONE · GOING · ADMIT ONE · </textPath></text>
+            <text font-family="Darker Grotesque" font-weight="900" font-size="19" letter-spacing="3.2" stroke="none"><textPath href="#ring-a" textLength="476" lengthAdjust="spacing">GOING / ADMIT ONE / GOING / ADMIT ONE / </textPath></text>
             <text x="100" y="113" text-anchor="middle" font-family="Darker Grotesque" font-weight="900" font-size="38" letter-spacing="1" stroke="none">GOING</text>
           </g>
         </svg>
@@ -632,10 +612,9 @@
   </section>
 
   <!-- ===================== FOR ORGANISERS ===================== -->
-  <section id="organisers" class="band org g-ink dots" aria-labelledby="org-title">
+  <section id="organisers" class="band org g-ink" aria-labelledby="org-title">
     <div class="wrap cols">
       <div>
-        <span class="kicker">For organisers</span>
         <div class="head" style="margin-bottom:0">
           <h2 id="org-title">Your class deserves a full room.</h2>
           <p class="lead">Yoga teachers, tutors, run-club leads, potters, guitar teachers, game-night hosts. List it once and stop living in group chats.</p>
@@ -643,7 +622,7 @@
         <ul class="feats">
           <li><span><b>List in minutes.</b> A one-off event or a weekly class with its own schedule.</span></li>
           <li><span><b>Share one link.</b> Drop it in every group you’re already in.</span></li>
-          <li><span><b>A real headcount.</b> Neighbours register free, so you know who’s coming.</span></li>
+          <li><span><b>Know your headcount.</b> Neighbours register free, so you know who’s coming.</span></li>
           <li><span><b>Check people in at the door.</b> Scan their QR ticket.</span></li>
           <li><span><b>Keep your regulars close.</b> Post announcements to your community and see how your listings are doing.</span></li>
         </ul>
@@ -667,17 +646,14 @@
           <defs>
             <filter id="press-b" x="-10%" y="-10%" width="120%" height="120%">
               <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="warp"/>
-              <feDisplacementMap in="SourceGraphic" in2="warp" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="rough"/>
-              <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="18" result="grain"/>
-              <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3.2 2.55" result="mask"/>
-              <feComposite in="rough" in2="mask" operator="in"/>
+              <feDisplacementMap in="SourceGraphic" in2="warp" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
             </filter>
             <path id="ring-b" d="M100,100 m-77,0 a77,77 0 1,1 154,0 a77,77 0 1,1 -154,0"/>
           </defs>
           <g filter="url(#press-b)" fill="#1C1710" stroke="#1C1710">
             <circle cx="100" cy="100" r="93" fill="none" stroke-width="7"/>
             <circle cx="100" cy="100" r="62" fill="none" stroke-width="3" stroke-dasharray="7 5"/>
-            <text font-family="Darker Grotesque" font-weight="900" font-size="19" letter-spacing="3.2" stroke="none"><textPath href="#ring-b" textLength="476" lengthAdjust="spacing">HOSTED · SAINIKPURI · HOSTED · SAINIKPURI · </textPath></text>
+            <text font-family="Darker Grotesque" font-weight="900" font-size="19" letter-spacing="3.2" stroke="none"><textPath href="#ring-b" textLength="476" lengthAdjust="spacing">HOSTED / SAINIKPURI / HOSTED / SAINIKPURI / </textPath></text>
             <text x="100" y="111" text-anchor="middle" font-family="Darker Grotesque" font-weight="900" font-size="32" letter-spacing="1" stroke="none">HOSTED</text>
           </g>
         </svg>
@@ -689,7 +665,6 @@
   <section id="sainikpuri" class="band where g-paper" aria-labelledby="where-title">
     <div class="wrap cols">
       <div>
-        <span class="kicker">Sainikpuri first</span>
         <div class="head" style="margin-bottom:0">
           <h2 id="where-title">Starting in Sainikpuri.<br><span>Then the next street over.</span></h2>
           <p class="lead">Ilaka is built neighbourhood by neighbourhood, so what you see is actually near you. The web beta opens in Sainikpuri (500094) on Wed 18 Nov.</p>
@@ -700,34 +675,31 @@
       </div>
       <div class="mapcard">
         <svg viewBox="0 0 600 520" role="img" aria-label="Schematic map: Sainikpuri at the centre, with Alwal, Kapra, ECIL, AS Rao Nagar and Malkajgiri around it. Not to scale.">
-          <defs><pattern id="ht" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="2.6" fill="#FF7A1F"/></pattern>
-            <radialGradient id="htfade"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
-            <mask id="htm"><circle cx="300" cy="270" r="120" fill="url(#htfade)"/></mask></defs>
-          <g stroke="rgba(251,242,228,.12)" stroke-width="4" fill="none">
+          <g stroke="rgba(255,255,255,.12)" stroke-width="4" fill="none">
             <path d="M-10 380 L610 170"/><path d="M200 540 L380 -10"/><path d="M-10 210 L610 430"/><path d="M470 540 L610 400"/>
           </g>
-          <rect x="180" y="150" width="240" height="240" fill="url(#ht)" mask="url(#htm)"/>
-          <g fill="none" stroke="rgba(251,242,228,.38)" stroke-width="3" stroke-dasharray="10 10">
+          <circle cx="300" cy="270" r="112" fill="none" stroke="#FF7A1F" stroke-width="3" stroke-dasharray="8 8"/>
+          <g fill="none" stroke="rgba(255,255,255,.38)" stroke-width="3" stroke-dasharray="10 10">
             <circle cx="300" cy="270" r="96"/><circle cx="300" cy="270" r="170"/><circle cx="300" cy="270" r="244"/>
           </g>
-          <g fill="#1C1710" stroke="#FBF2E4" stroke-width="4">
+          <g fill="#1C1710" stroke="#FFFFFF" stroke-width="4">
             <circle cx="318" cy="364" r="8"/><circle cx="430" cy="392" r="8"/><circle cx="466" cy="282" r="8"/><circle cx="160" cy="124" r="8"/><circle cx="150" cy="432" r="8"/>
           </g>
-          <g font-family="Plus Jakarta Sans" font-weight="800" font-size="16" letter-spacing="1.8" fill="rgba(251,242,228,.78)">
+          <g font-family="Plus Jakarta Sans" font-weight="800" font-size="16" letter-spacing="1.8" fill="rgba(255,255,255,.78)">
             <text x="304" y="394" text-anchor="end">AS RAO NAGAR</text>
             <text x="446" y="398">ECIL</text>
             <text x="482" y="288">KAPRA</text>
             <text x="176" y="130">ALWAL</text>
             <text x="134" y="438" text-anchor="end">MALKAJGIRI</text>
           </g>
-          <circle cx="300" cy="270" r="40" fill="#FF7A1F" stroke="#FBF2E4" stroke-width="8"/>
+          <circle cx="300" cy="270" r="40" fill="#FF7A1F" stroke="#FFFFFF" stroke-width="8"/>
           <circle cx="300" cy="270" r="15" fill="#1C1710"/>
           <g transform="translate(340 196) rotate(-3)">
-            <rect x="0" y="0" width="226" height="44" rx="22" fill="#FFFBF3" stroke="#1C1710" stroke-width="3"/>
+            <rect x="0" y="0" width="226" height="44" rx="22" fill="#F4F4F4" stroke="#1C1710" stroke-width="3"/>
             <text x="20" y="29" font-family="Plus Jakarta Sans" font-weight="800" font-size="16" letter-spacing="1.4" fill="#1C1710">SAINIKPURI</text>
             <text x="140" y="30" font-family="Darker Grotesque" font-weight="900" font-size="21" letter-spacing="1.5" fill="rgba(28,23,16,.62)">500094</text>
           </g>
-          <text x="580" y="500" text-anchor="end" font-family="Plus Jakarta Sans" font-weight="800" font-size="12" letter-spacing="2" fill="rgba(251,242,228,.5)">NOT TO SCALE</text>
+          <text x="580" y="500" text-anchor="end" font-family="Plus Jakarta Sans" font-weight="800" font-size="12" letter-spacing="2" fill="rgba(255,255,255,.5)">NOT TO SCALE</text>
         </svg>
       </div>
     </div>
@@ -736,7 +708,6 @@
   <!-- ===================== FOUNDERS ===================== -->
   <section id="founders" class="band founders g-paper" aria-labelledby="founders-title">
     <div class="wrap">
-      <span class="kicker">Why we’re building this</span>
       <div class="head" style="margin-bottom:0">
         <h2 id="founders-title">Three neighbours from Sainikpuri.</h2>
         <p class="quote">“We kept missing out on things happening two streets away: a run club, a pottery workshop, a tuition class that would’ve been perfect. Ilaka started as a fix for our own neighbourhood, and it’s built to work for yours next.”</p>
@@ -748,7 +719,7 @@
         </figure>
         <figure class="person">
           <img src="assets/photos/founder-gagan.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Gagan Sagar, founder of Ilaka" />
-          <figcaption><h3>Gagan Sagar</h3><div class="role">Founder</div><p>10% strategy, 90% “let’s see what happens.”</p></figcaption>
+          <figcaption><h3>Gagan Sagar</h3><div class="role">Founder</div><p>Some strategy, a lot of “let’s see what happens.”</p></figcaption>
         </figure>
         <figure class="person">
           <img src="assets/photos/founder-ankush.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Ankush Mahanty, founder of Ilaka" />
@@ -762,8 +733,7 @@
   <section id="faq" class="band faq g-ink" aria-labelledby="faq-title">
     <div class="wrap">
       <div class="head">
-        <span class="kicker">FAQ</span>
-        <h2 id="faq-title">Good questions.</h2>
+        <h2 id="faq-title">Questions people ask us</h2>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span>Is Ilaka free to use?</span><span class="faq-icon" aria-hidden="true">+</span></button>
@@ -1072,7 +1042,7 @@
     var pad = sh + sw * 2;
     var s = '<svg class="t-shape" aria-hidden="true" width="' + (w + pad) + '" height="' + (h + pad) + '" viewBox="' + (-sw) + ' ' + (-sw) + ' ' + (w + pad) + ' ' + (h + pad) + '" style="left:' + (-sw) + 'px;top:' + (-sw) + 'px">';
     s += '<path d="' + d + '" fill="' + ink + '" transform="translate(' + sh + ',' + sh + ')"/>';
-    s += '<path d="' + d + '" fill="#FFFBF3" stroke="' + ink + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
+    s += '<path d="' + d + '" fill="#F4F4F4" stroke="' + ink + '" stroke-width="' + sw + '" stroke-linejoin="round"/>';
     var inset = n + 10;
     tears.forEach(function(t){
       s += vertical
