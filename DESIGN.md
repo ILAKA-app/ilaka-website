@@ -1,6 +1,6 @@
 # DESIGN.md — Ilaka marketing site
 
-Neo-brutalist warm-cream system, implemented from the Claude Design component
+Neo-brutalist system on white, implemented from the Claude Design component
 **"Ilaka Landing.dc.html"** (design project `840a6ff1-bd3b-4350-843d-8332b6cde45d`) and rebuilt
 as a standalone, dependency-free page in `index.html`.
 
@@ -10,20 +10,21 @@ Brand hexes are the source of truth. Neutrals are tinted warm, not grey.
 
 | Role | Hex | Use |
 |------|-----|-----|
-| Paper (cream) | `#FBF2E4` | dominant page surface |
-| Card | `#FFFBF3` | inputs, light cards, insets |
+| Paper (white) | `#FFFFFF` | dominant page surface |
+| Card | `#F4F4F4` | inputs, light cards, insets |
 | Ink | `#1C1710` | text, borders, dark bands (organisers, FAQ, footer) |
 | Accent | `#FF7A1F` | primary action, highlights, the final CTA band |
 | Error | `#E63B60` | form validation only |
 
 The accent is a **committed** role, not a timid ≤10% dab: it carries buttons, the final CTA
-background, kicker labels, marquee dots, and the numbered organiser cards. The design ships
+background, marquee dots, and the numbered organiser cards. The design ships
 alternate accents (`#FF7A1F` orange, `#E63B60` pink-red, `#0F8F82` teal, `#6B4EFF` violet); the
 live default is orange. Accent is exposed as the `--accent` CSS variable, so a re-skin is a
 one-line change.
 
-Texture: a faint ink radial-dot grid (`rgba(28,23,16,0.09)` on a 24px grid) on the hero, and a
-denser grid on the accent final CTA. Dark bands (ink `#1C1710`) alternate with cream to pace
+Surfaces are flat colour: no dot grids, halftones, grain or glows (Dec 2026 pass to remove
+patterns that read as AI-generated: no cream, no eyebrow labels, no numbered sections, no middle
+dots between words, no made-up numbers). Dark bands (ink `#1C1710`) alternate with cream to pace
 the long scroll.
 
 ## Typography
