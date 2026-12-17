@@ -292,10 +292,20 @@
     .hero .ctas .btn{flex:1 1 auto}
   }
 
+  /* Magnetic button: the hero's main button leans toward a nearby mouse pointer. */
+  .btn.magnetic{translate:var(--mx,0px) var(--my,0px);transition:transform .15s ease,box-shadow .15s ease,translate .35s cubic-bezier(.3,1.4,.5,1)}
+  /* Button to progress: while the signup is sent, the button fills like a bar. */
+  .btn[aria-busy="true"]{position:relative;overflow:hidden;isolation:isolate}
+  .btn[aria-busy="true"]::before{content:"";position:absolute;inset:0;z-index:-1;background:currentColor;opacity:.16;
+    transform-origin:left center;animation:btn-fill 2.4s cubic-bezier(.1,.7,.3,1) forwards}
+  @keyframes btn-fill{from{transform:scaleX(0)}to{transform:scaleX(.92)}}
+
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
     .pile .slip{animation:none}
     .btn{transition:none}
+    .btn.magnetic{translate:none}
+    .btn[aria-busy="true"]::before{animation:none}
   }
   </style>
   <script type="application/ld+json">
@@ -454,7 +464,7 @@
         <h1 id="hero-title">Every class near you, lost in WhatsApp groups.</h1>
         <p class="lead">That’s how most neighbourhoods find out what’s on. Ilaka puts it on one page, starting in Sainikpuri.</p>
         <div class="ctas">
-          <a href="#join" class="btn accent">Join the waitlist</a>
+          <a href="#join" class="btn accent magnetic">Join the waitlist</a>
           <a href="#organisers" class="btn ghost">I run a class</a>
         </div>
         <p class="note">Free for neighbours. The web beta is open now at <a href="https://app.ilaka.co.in">app.ilaka.co.in</a>.</p>
@@ -973,9 +983,9 @@
         }
         state.email = email;
         var btn = form.querySelector("button[type=submit]");
-        if (btn){ btn.disabled = true; btn.textContent = "Joining…"; }
+        if (btn){ btn.disabled = true; btn.setAttribute("aria-busy", "true"); btn.textContent = "Joining…"; }
         persist(email).then(function(res){
-          if (btn){ btn.disabled = false; btn.textContent = "Join the waitlist"; }
+          if (btn){ btn.disabled = false; btn.removeAttribute("aria-busy"); btn.textContent = "Join the waitlist"; }
           if (res.ok){ showSuccess(res.alreadyOnList); return; }
           // Never claim a signup we could not record. The server answered but
           // said no: tell the visitor why instead of "couldn't reach".
@@ -1063,6 +1073,28 @@
   }
 
   applyRole();
+
+  // Magnetic button. Only with a mouse (not touch), and not when motion is reduced.
+  // Within 80px of the button it leans up to 6px toward the pointer, then springs back.
+  var fine = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (fine && !still){
+    document.querySelectorAll(".btn.magnetic").forEach(function(b){
+      var raf = 0;
+      document.addEventListener("pointermove", function(e){
+        if (raf) return;
+        raf = requestAnimationFrame(function(){
+          raf = 0;
+          var r = b.getBoundingClientRect();
+          var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+          var dx = e.clientX - cx, dy = e.clientY - cy;
+          var near = Math.abs(dx) < r.width / 2 + 80 && Math.abs(dy) < r.height / 2 + 80;
+          b.style.setProperty("--mx", near ? Math.max(-6, Math.min(6, dx * 0.12)) + "px" : "0px");
+          b.style.setProperty("--my", near ? Math.max(-6, Math.min(6, dy * 0.2)) + "px" : "0px");
+        });
+      }, { passive: true });
+    });
+  }
 })();
 </script>
 </body>
