@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Local Events, Classes &amp; Things to Do in Sainikpuri | Ilaka</title>
-  <meta name="description" content="Find yoga, run clubs, workshops, tuitions and community events minutes from home in Sainikpuri, Hyderabad. Register free. Show your ticket at the door. Join the Ilaka beta waitlist." />
+  <meta name="description" content="Find yoga, run clubs, workshops, tuitions and community events minutes from home in Sainikpuri, Hyderabad. Register free. Show your ticket at the door. The Ilaka web beta is open now." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://www.ilaka.co.in/" />
   <meta name="theme-color" content="#1C1710" />
@@ -16,14 +16,14 @@
   <meta property="og:locale" content="en_IN" />
   <meta property="og:url" content="https://www.ilaka.co.in/" />
   <meta property="og:title" content="Local Events, Classes &amp; Things to Do in Sainikpuri | Ilaka" />
-  <meta property="og:description" content="Find yoga, run clubs, workshops, tuitions and community events minutes from home in Sainikpuri, Hyderabad. Register free. Show your ticket at the door. Join the Ilaka beta waitlist." />
+  <meta property="og:description" content="Find yoga, run clubs, workshops, tuitions and community events minutes from home in Sainikpuri, Hyderabad. Register free. Show your ticket at the door. The Ilaka web beta is open now." />
   <meta property="og:image" content="https://www.ilaka.co.in/assets/photos/community-2.jpg" />
   <meta property="og:image:width" content="800" />
   <meta property="og:image:height" content="450" />
   <meta property="og:image:alt" content="Riders and adventure motorcycles on a rocky plateau under a wide sky" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Local Events, Classes &amp; Things to Do in Sainikpuri | Ilaka" />
-  <meta name="twitter:description" content="Find yoga, run clubs, workshops, tuitions and community events minutes from home in Sainikpuri, Hyderabad. Register free. Show your ticket at the door. Join the Ilaka beta waitlist." />
+  <meta name="twitter:description" content="Find yoga, run clubs, workshops, tuitions and community events minutes from home in Sainikpuri, Hyderabad. Register free. Show your ticket at the door. The Ilaka web beta is open now." />
   <meta name="twitter:image" content="https://www.ilaka.co.in/assets/photos/community-2.jpg" />
 
   <!-- Brand fonts are self-hosted (SIL OFL 1.1, licences in assets/fonts/), latin subset only. -->
@@ -128,7 +128,8 @@
   .hero{position:relative;overflow:hidden;padding:clamp(40px,6vw,88px) var(--gut) clamp(48px,6vw,96px)}
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
   .hero h1{font-size:clamp(40px,5vw,68px);line-height:.95;margin:22px 0 24px;color:var(--paper)}
-  .hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .ctas{display:flex;flex-wrap:wrap;gap:14px}
+  .hero .ctas{margin-top:32px}
   .hero .note{margin-top:20px;font:600 14px/1.4 var(--body);color:var(--paper-60)}
   .pile{position:relative;container-type:inline-size;width:100%;max-width:620px;aspect-ratio:1/1;margin:0 0 0 auto;padding:0}
   .pile .slip{position:absolute;left:var(--x);top:var(--y);transform:rotate(var(--r));font-size:max(13px,3.5cqw);
@@ -155,30 +156,12 @@
   .replies{display:flex;flex-wrap:wrap;gap:18px 16px;justify-content:center;padding:10px 0;margin:0;font-size:clamp(17px,1.8vw,24px)}
   .replies .slip{transform:rotate(var(--r))}
 
-  /* the answer card: ink, with the waitlist form inside */
+  /* the answer card: ink, with the way into the app */
   .answer{position:relative;background:var(--ink);color:var(--paper);border:3px solid var(--ink);border-radius:24px;box-shadow:10px 10px 0 var(--accent);
     padding:clamp(28px,4vw,56px);max-width:1100px;margin:clamp(56px,7vw,96px) auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;scroll-margin-top:96px}
   .answer .wm{font-size:clamp(56px,7vw,96px)}
   .answer h2{font-size:clamp(30px,3.4vw,46px);line-height:1.02;margin:22px 0 14px;color:var(--paper)}
   .answer p{font:500 17px/1.55 var(--body);color:var(--paper-72)}
-
-  /* ---------- waitlist form (two blocks share state) ---------- */
-  .wl .roles{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
-  .role-btn{padding:10px 16px;border-radius:100px;cursor:pointer;font-size:14px;background:var(--card);color:var(--ink);border:2.5px solid rgba(28,23,16,.25);
-    font-weight:600;transition:background .12s ease,border-color .12s ease}
-  .role-btn.is-active{background:var(--accent);border-color:var(--ink);font-weight:700}
-  .on-ink .role-btn{background:transparent;color:var(--paper);border-color:rgba(255,255,255,.35)}
-  .on-ink .role-btn.is-active{background:var(--accent);color:var(--ink);border-color:var(--accent)}
-  .wl-form{display:flex;gap:10px;flex-wrap:wrap}
-  .wl-email{flex:1 1 220px;min-width:0;padding:14px 18px;border:2.5px solid var(--ink);border-radius:12px;font:500 16px var(--body);background:var(--card);color:var(--ink)}
-  .wl-form .btn{border-radius:12px;padding:14px 24px;box-shadow:none}
-  .wl-form .btn:hover{transform:none;box-shadow:none}
-  .wl-error{color:var(--err);font-size:13.5px;margin:10px 0 0;font-weight:600}
-  .on-ink .wl-error{color:#FF8FA6}
-  .wl-success{padding:16px 20px;background:var(--ink);color:var(--paper);border-radius:14px;font-weight:600;border:2.5px solid var(--ink)}
-  .on-ink .wl-success{background:var(--accent);color:var(--ink)}
-  .wl .hint{font-size:13px;margin-top:14px;color:var(--ink-62)}
-  .on-ink .wl .hint{color:var(--paper-60)}
 
   /* ---------- section heads ---------- */
   .band{padding:clamp(64px,8vw,112px) var(--gut)}
@@ -264,7 +247,8 @@
   .final{text-align:center;padding:clamp(72px,9vw,120px) var(--gut)}
   .final h2{font-size:clamp(44px,6vw,84px);line-height:.95}
   .final .lead{margin:18px auto 34px;color:var(--ink);max-width:620px}
-  .final .wl{max-width:620px;margin:0 auto;text-align:left;background:var(--paper);border:3px solid var(--ink);border-radius:24px;padding:clamp(22px,3vw,32px);box-shadow:8px 8px 0 var(--ink)}
+  .final .ctas{justify-content:center}
+  .final .btn.ghost:hover{background:rgba(28,23,16,.08)}
 
   /* ---------- footer ---------- */
   footer{background:var(--ink);color:var(--paper-72);padding:56px var(--gut) 28px}
@@ -361,7 +345,7 @@
         "@id": "https://www.ilaka.co.in/#website",
         "url": "https://www.ilaka.co.in/",
         "name": "Ilaka",
-        "description": "Find yoga, run clubs, workshops, tuitions and community events minutes from home in Sainikpuri, Hyderabad. Register free. Show your ticket at the door. Join the Ilaka beta waitlist.",
+        "description": "Find yoga, run clubs, workshops, tuitions and community events minutes from home in Sainikpuri, Hyderabad. Register free. Show your ticket at the door. The Ilaka web beta is open now.",
         "inLanguage": "en-IN",
         "publisher": {
           "@id": "https://www.ilaka.co.in/#organization"
@@ -395,7 +379,7 @@
             "name": "I run a class or workshop. How do I get listed?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Join the waitlist as an organiser. We're onboarding 25 founding organisers in Sainikpuri in person, and we'll set up your first listing with you."
+              "text": "Apply at app.ilaka.co.in/apply. We're onboarding 25 founding organisers in Sainikpuri in person, and we'll set up your first listing with you."
             }
           },
           {
@@ -416,10 +400,10 @@
           },
           {
             "@type": "Question",
-            "name": "When does the beta open?",
+            "name": "Is the beta open?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The web beta opens in Sainikpuri on Wednesday 18 November, starting with our first invites. Everyone on the waitlist gets in after that. Take an early look at app.ilaka.co.in."
+              "text": "It is open now in Sainikpuri. Open it in your phone’s browser at app.ilaka.co.in."
             }
           }
         ]
@@ -440,7 +424,7 @@
       <a href="#organisers">For organisers</a>
       <a href="#sainikpuri">Sainikpuri</a>
       <a href="#faq">FAQ</a>
-      <a href="#join" class="btn accent">Join the waitlist</a>
+      <a href="https://app.ilaka.co.in" class="btn accent">Open the app</a>
     </nav>
   </div>
 </header>
@@ -454,10 +438,10 @@
         <h1 id="hero-title">Every class near you, lost in WhatsApp groups.</h1>
         <p class="lead">That’s how most neighbourhoods find out what’s on. Ilaka puts it on one page, starting in Sainikpuri.</p>
         <div class="ctas">
-          <a href="#join" class="btn accent">Join the waitlist</a>
+          <a href="https://app.ilaka.co.in" class="btn accent">Open the app</a>
           <a href="#organisers" class="btn ghost">I run a class</a>
         </div>
-        <p class="note">Free for neighbours. The web beta is open now at <a href="https://app.ilaka.co.in">app.ilaka.co.in</a>.</p>
+        <p class="note">Free for neighbours. The web beta is open now.</p>
       </div>
       <ul class="pile" aria-label="Messages about one yoga class, spread across different groups">
         <li class="slip" style="--x:60%;--y:2%;--r:8deg;--i:0"><small>Society notices</small>Plumber number?</li>
@@ -561,19 +545,9 @@
           <h2>One page for what’s on near you.</h2>
           <p>Register free. Show your ticket at the door. The organiser knows who’s coming.</p>
         </div>
-        <div class="wl">
-          <div class="roles">
-            <button type="button" class="role-btn is-active" data-role="business">I run a business/class</button>
-            <button type="button" class="role-btn" data-role="participant">I'm looking for things to do</button>
-          </div>
-          <form class="wl-form" novalidate>
-            <label class="skip" for="wl-email-1">Email address</label>
-            <input id="wl-email-1" type="email" class="wl-email" placeholder="you@email.com" autocomplete="email" maxlength="254" />
-            <button type="submit" class="btn accent">Join the waitlist</button>
-          </form>
-          <p class="wl-error" hidden></p>
-          <div class="wl-success" hidden></div>
-          <p class="hint">Free for neighbours. No spam, ever.</p>
+        <div class="ctas">
+          <a href="https://app.ilaka.co.in" class="btn accent">Open the app</a>
+          <a href="https://app.ilaka.co.in/apply" class="btn ghost">I run a class</a>
         </div>
       </div>
     </section>
@@ -640,7 +614,7 @@
         <div>
           <h3>founding organisers in Sainikpuri.</h3>
           <p>We’ll sit with you and set up your first listing, in person. Your neighbours see it first.</p>
-          <a href="#join" class="btn ink role-cta" data-role="business">I run a class in Sainikpuri</a>
+          <a href="https://app.ilaka.co.in/apply" class="btn ink">I run a class in Sainikpuri</a>
         </div>
         <svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
           <defs>
@@ -667,7 +641,7 @@
       <div>
         <div class="head" style="margin-bottom:0">
           <h2 id="where-title">Starting in Sainikpuri.<br><span>Then the next street over.</span></h2>
-          <p class="lead">Ilaka is built neighbourhood by neighbourhood, so what you see is actually near you. The web beta opens in Sainikpuri (500094) on Wed 18 Nov.</p>
+          <p class="lead">Ilaka is built neighbourhood by neighbourhood, so what you see is actually near you. The web beta is open now in Sainikpuri (500094).</p>
         </div>
         <ul class="chips" aria-label="Things people run nearby">
           <li>Yoga</li><li>Run clubs</li><li>Tuitions</li><li>Pottery</li><li>Guitar</li><li>Dance</li><li>Game nights</li><li>Trivia</li><li>Workshops</li>
@@ -745,7 +719,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span>I run a class or workshop. How do I get listed?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <p class="faq-a">Join the waitlist as an organiser. We’re onboarding 25 founding organisers in Sainikpuri in person, and we’ll set up your first listing with you.</p>
+        <p class="faq-a"><a href="https://app.ilaka.co.in/apply">Apply in the app</a>. We’re onboarding 25 founding organisers in Sainikpuri in person, and we’ll set up your first listing with you.</p>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false"><span>Do you handle payments?</span><span class="faq-icon" aria-hidden="true">+</span></button>
@@ -756,28 +730,19 @@
         <p class="faq-a">No. Ilaka works in your phone’s browser.</p>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false"><span>When does the beta open?</span><span class="faq-icon" aria-hidden="true">+</span></button>
-        <p class="faq-a">The web beta opens in Sainikpuri on Wednesday 18 November, starting with our first invites. Everyone on the waitlist gets in after that. Take an early look at <a href="https://app.ilaka.co.in">app.ilaka.co.in</a>.</p>
+        <button class="faq-q" aria-expanded="false"><span>Is the beta open?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+        <p class="faq-a">It is open now in Sainikpuri. Open it in your phone’s browser at <a href="https://app.ilaka.co.in">app.ilaka.co.in</a>.</p>
       </div>
     </div>
   </section>
 
-  <!-- ===================== FINAL WAITLIST ===================== -->
-  <section id="waitlist-final" class="final g-accent" aria-labelledby="final-title">
-    <h2 id="final-title">Be first in line.</h2>
+  <!-- ===================== FINAL CALL ===================== -->
+  <section id="open-app" class="final g-accent" aria-labelledby="final-title">
+    <h2 id="final-title">See what’s on near you.</h2>
     <p class="lead">The web beta is open now in Sainikpuri.</p>
-    <div class="wl">
-      <div class="roles">
-        <button type="button" class="role-btn is-active" data-role="business">I run a business/class</button>
-        <button type="button" class="role-btn" data-role="participant">I'm looking for things to do</button>
-      </div>
-      <form class="wl-form" novalidate>
-        <label class="skip" for="wl-email-2">Email address</label>
-        <input id="wl-email-2" type="email" class="wl-email" placeholder="you@email.com" autocomplete="email" maxlength="254" />
-        <button type="submit" class="btn ink">Join the waitlist</button>
-      </form>
-      <p class="wl-error" hidden></p>
-      <div class="wl-success" hidden></div>
+    <div class="ctas">
+      <a href="https://app.ilaka.co.in" class="btn ink">Open the app</a>
+      <a href="https://app.ilaka.co.in/apply" class="btn ghost">I run a class</a>
     </div>
   </section>
 </main>
@@ -825,177 +790,6 @@
 <script>
 (function(){
   "use strict";
-
-  /* ---- Where waitlist signups go. POSTs { email, role } and only shows
-     success on a 2xx, so a signup is never silently dropped. Every signup
-     is also mirrored to localStorage as a backup.
-
-     Backend: ilaka-backend's `waitlist` module (POST /api/v1/waitlist),
-     deployed on Railway. Note the /api/v1 prefix — the service sets it
-     globally in main.ts for every route except /health. ---- */
-  var WAITLIST_ENDPOINT = "https://backend-production-dfd0.up.railway.app/api/v1/waitlist";
-  var SUPPORT_EMAIL = "support@ilaka.co.in";
-
-  var state = { role: "business", email: "", submitted: false, duplicate: false };
-
-  var SUCCESS = {
-    business: "You're on the list! We'll reach out about early organiser access.",
-    participant: "You're on the list! We'll ping you the moment Ilaka goes live near you."
-  };
-
-  /* Shown when the backend reports the address was already stored, so a second
-     submission reads as recognition rather than a duplicate thank-you. Same
-     tail as SUCCESS — the promise doesn't change, only the greeting. */
-  var DUPLICATE = {
-    business: "We know, we know \u2014 you're already on the list. Sit tight, we'll reach out about early organiser access.",
-    participant: "We know, we know \u2014 you're already on the list. Sit tight, we'll ping you the moment Ilaka goes live near you."
-  };
-  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  var EMAIL_MAX_LEN = 254; // RFC 5321 4.5.3.1.3
-
-  /* EMAIL_RE alone lets through typos the backend's @IsEmail() rejects with a
-     400 (e.g. "name@gmail..com", "name@gmail.com,", "name@gmail.c"), and a 400
-     used to surface as "Couldn't reach our server". Catch the common ones here
-     so the visitor is told to fix the address instead. */
-  function looksLikeEmail(email){
-    if (!email || email.length > EMAIL_MAX_LEN || !EMAIL_RE.test(email)) return false;
-    if (/[,;]|\.\./.test(email)) return false;
-    var at = email.lastIndexOf("@");
-    var local = email.slice(0, at), domain = email.slice(at + 1);
-    if (local.charAt(0) === "." || local.charAt(local.length - 1) === ".") return false;
-    var labels = domain.split(".");
-    for (var i = 0; i < labels.length; i++){
-      if (!labels[i] || labels[i].charAt(0) === "-" || labels[i].charAt(labels[i].length - 1) === "-" || /_/.test(labels[i])) return false;
-    }
-    return /^([a-z\u00a1-\uffff]{2,}|xn[a-z0-9-]{2,})$/i.test(labels[labels.length - 1]);
-  }
-
-  var BAD_EMAIL_MSG = "That email address doesn\u2019t look right. Check it and try again.";
-
-  var blocks = Array.prototype.slice.call(document.querySelectorAll(".wl"));
-
-  function applyRole(){
-    document.querySelectorAll(".role-btn").forEach(function(btn){
-      btn.classList.toggle("is-active", btn.getAttribute("data-role") === state.role);
-    });
-    blocks.forEach(function(b){
-      var s = b.querySelector(".wl-success");
-      if (s) s.textContent = messageForRole();
-    });
-  }
-
-  // The role toggle stays clickable after submitting, so the shown message has
-  // to keep tracking the role — without reverting a "already on the list" into
-  // a fresh thank-you.
-  function messageForRole(){
-    return (state.duplicate ? DUPLICATE : SUCCESS)[state.role];
-  }
-
-  function setRole(role){
-    if (role !== "business" && role !== "participant") return;
-    state.role = role;
-    applyRole();
-  }
-
-  function showSuccess(alreadyOnList){
-    state.submitted = true;
-    state.duplicate = !!alreadyOnList;
-    blocks.forEach(function(b){
-      var form = b.querySelector(".wl-form");
-      var err  = b.querySelector(".wl-error");
-      var succ = b.querySelector(".wl-success");
-      if (err){ err.hidden = true; err.textContent = ""; }
-      if (form) form.hidden = true;
-      if (succ){ succ.textContent = messageForRole(); succ.hidden = false; }
-    });
-  }
-
-  function backup(email){
-    try {
-      var saved = JSON.parse(localStorage.getItem("ilaka_waitlist") || "[]");
-      saved.push({ email: email, role: state.role, at: new Date().toISOString() });
-      localStorage.setItem("ilaka_waitlist", JSON.stringify(saved));
-    } catch(e){ /* storage unavailable — ignore */ }
-  }
-
-  /* Resolves { ok, alreadyOnList, status } (status 0 = no response at all). `ok` is true only when the backend actually
-     accepted the signup; `alreadyOnList` is the backend's report that this
-     address was already stored (a duplicate is still a 2xx — nothing went
-     wrong). An unreadable or older response body just means no duplicate
-     flag, which degrades to the ordinary success message. */
-  function persist(email){
-    backup(email);
-    if (!WAITLIST_ENDPOINT) return Promise.resolve({ ok: false, alreadyOnList: false, status: 0 });
-    return fetch(WAITLIST_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email: email, role: state.role })
-    }).then(function(r){
-      if (!r.ok) return { ok: false, alreadyOnList: false, status: r.status };
-      return r.json().then(function(body){
-        return { ok: true, alreadyOnList: !!(body && body.alreadyOnList) };
-      }).catch(function(){ return { ok: true, alreadyOnList: false }; });
-    }).catch(function(){ return { ok: false, alreadyOnList: false, status: 0 }; });
-  }
-
-  // role toggle buttons (in both waitlist blocks)
-  document.querySelectorAll(".role-btn").forEach(function(btn){
-    btn.addEventListener("click", function(){ setRole(btn.getAttribute("data-role")); });
-  });
-
-  // "I run a business / I'm looking for things to do" CTAs elsewhere on the page
-  document.querySelectorAll(".role-cta").forEach(function(a){
-    a.addEventListener("click", function(){ setRole(a.getAttribute("data-role")); });
-  });
-
-  // keep both email inputs in sync + validate on submit
-  blocks.forEach(function(b){
-    var form  = b.querySelector(".wl-form");
-    var input = b.querySelector(".wl-email");
-    var err   = b.querySelector(".wl-error");
-    if (input){
-      input.addEventListener("input", function(){
-        state.email = input.value;
-        if (err){ err.hidden = true; }
-        blocks.forEach(function(other){
-          var oi = other.querySelector(".wl-email");
-          if (oi && oi !== input) oi.value = input.value;
-        });
-      });
-    }
-    if (form){
-      form.addEventListener("submit", function(e){
-        e.preventDefault();
-        var email = (input ? input.value : state.email || "").trim();
-        if (!looksLikeEmail(email)){
-          if (err){ err.textContent = email ? BAD_EMAIL_MSG : "Enter a valid email address"; err.hidden = false; }
-          return;
-        }
-        state.email = email;
-        var btn = form.querySelector("button[type=submit]");
-        if (btn){ btn.disabled = true; btn.textContent = "Joining…"; }
-        persist(email).then(function(res){
-          if (btn){ btn.disabled = false; btn.textContent = "Join the waitlist"; }
-          if (res.ok){ showSuccess(res.alreadyOnList); return; }
-          // Never claim a signup we could not record. The server answered but
-          // said no: tell the visitor why instead of "couldn't reach".
-          if (err && res.status === 400){
-            err.textContent = BAD_EMAIL_MSG; err.hidden = false; return;
-          }
-          if (err && res.status === 429){
-            err.textContent = "Too many tries from this connection. Wait a minute, then try again.";
-            err.hidden = false; return;
-          }
-          if (err){
-            err.innerHTML = "Couldn’t reach our server. Email <a href=\"mailto:" +
-              SUPPORT_EMAIL + "\" style=\"text-decoration:underline\">" + SUPPORT_EMAIL +
-              "</a> and we’ll add you.";
-            err.hidden = false;
-          }
-        });
-      });
-    }
-  });
 
   // FAQ accordion (one open at a time, matching the source)
   var faqItems = Array.prototype.slice.call(document.querySelectorAll(".faq-item"));
@@ -1062,7 +856,6 @@
     else window.addEventListener("resize", drawTicket);
   }
 
-  applyRole();
 })();
 </script>
 </body>
