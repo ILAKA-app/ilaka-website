@@ -13,13 +13,13 @@ Plain static HTML/CSS/JS: no build step, no framework, no dependencies.
 
 Two layers live here:
 
-- **`index.html`** — the pre-launch landing page. A single self-contained file
-  (neo-brutalist warm-cream design, inline CSS/JS) with the waitlist capture.
+- **`index.html`** — the landing page. A single self-contained file
+  (neo-brutalist warm-cream design, inline CSS/JS) that links into the app.
   It opens with the "problem" story from the Instagram launch kit (forty WhatsApp
   groups, posters on lamp posts, missed forwards, "who's coming?"), then how it
-  works, organisers, Sainikpuri-first, founders, FAQ and the final waitlist. Brand
+  works, organisers, Sainikpuri-first, founders, FAQ and a final link to the app. Brand
   fonts are self-hosted from `assets/fonts/` (SIL OFL 1.1, licences alongside), so
-  the page makes no third-party requests except the waitlist POST.
+  the page makes no third-party requests.
   See [`DESIGN.md`](DESIGN.md) and [`PRODUCT.md`](PRODUCT.md) for brand and voice.
 - **The legal pages** — required for Razorpay activation. Simpler layout sharing
   `css/style.css`, themed to the same palette and fonts.
@@ -28,7 +28,7 @@ Two layers live here:
 
 | File | Purpose |
 |---|---|
-| `index.html` | Landing page + waitlist |
+| `index.html` | Landing page |
 | `pricing.html` | Pricing / Products & Services |
 | `terms.html` | Terms & Conditions (interim — not lawyer-reviewed) |
 | `privacy.html` | Privacy Policy (DPDP Act framing) |
@@ -37,22 +37,12 @@ Two layers live here:
 | `shipping.html` | Shipping Policy (digital goods only) |
 | `event.html` | Public listing page, served at `/e/:id` via the `vercel.json` rewrite. Fetches `GET /api/v1/listings/:id` client-side and shows the photo, title, next dates, locality, organiser and a Free/price badge, with "Open in ILAKA" (`ilaka://listings/:id`) and "Get the app" (`/app`) buttons. |
 
-## Waitlist
+## Opening the app
 
-`index.html` POSTs `{ email, role }` as JSON to `WAITLIST_ENDPOINT` (declared at
-the top of the inline `<script>`) and shows the success state **only on a 2xx**.
-Every signup is also mirrored into `localStorage` under `ilaka_waitlist`.
-
-`WAITLIST_ENDPOINT` currently points at `ilaka-backend`'s deployed Railway host
-(`.../api/v1/waitlist`), not the `api.ilaka.co.in` custom domain — DNS for that
-subdomain isn't wired up yet. Once it is, switch this to
-`https://api.ilaka.co.in/api/v1/waitlist` so the URL doesn't depend on Railway's
-service hostname. The endpoint is idempotent per email, rate limited to 5/min per
-IP, and CORS already allows both `ilaka.co.in` and `www.ilaka.co.in`. Read
-signups back with `npm run waitlist:export` in `ilaka-backend`.
-
-(Earlier revisions of this doc described the endpoint as unset, then as a Google
-Apps Script stopgap — both superseded now that the real backend is deployed.)
+Every main button links to `https://app.ilaka.co.in`; organiser buttons link to
+`https://app.ilaka.co.in/apply`. The page no longer collects waitlist emails.
+Earlier signups stay in the backend's `waitlist_signups` table; read them with
+`npm run waitlist:export` in `apps/api` of the monorepo.
 
 ## Open items
 
