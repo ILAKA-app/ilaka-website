@@ -115,18 +115,13 @@ actually changing.
 ## One thing that is NOT done yet
 
 **Pricing is published but not chargeable.**
-`pricing.html` shows the CR-003a roster-indexed bands (₹0 / ₹199 / ₹499 / ₹999 /
-₹1,999). **CR-003 requires CA confirmation before any subscription is charged**,
-and that is still outstanding (PRD Open Question Q7). Publishing the bands is
-fine; billing against them is not, until the CA signs off and ILK-BOD-01 has been
-reissued to them.
+`pricing.html` shows ₹1,000 a month after 3 free months. Get CA confirmation before
+the first subscription is charged. No billing exists in the app yet.
 
 ---
 
 ## Where the content comes from
 
-- Prices mirror **ILK-BOD-01 §3.1–3.5** in the `ilaka-docs` repo, as amended by
-  **CR-003a**. Change the baseline document first, then mirror it here — do not
-  edit prices directly in `pricing.html`.
+- Prices follow **The Ilaka Bible**, section 6.
 - The landing page was authored at `ilaka-docs/website/` and copied here. Those
   two copies will drift; pick one as canonical when you get a chance.

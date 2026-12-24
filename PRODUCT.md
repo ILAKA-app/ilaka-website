@@ -7,8 +7,8 @@ register: brand
 Ilaka is a hyperlocal community, events, and class platform for India. It is two-sided:
 **organisers** (independent tutors, coaches, studios, event hosts) list their classes and
 events, and **neighbours** discover what is happening minutes from home, register, and pay in
-the app, with a QR ticket at the door. Free for neighbours; organisers pay a small commission
-only when they actually get paid.
+the app, with a QR ticket at the door. Free for neighbours; organisers get 3 months
+free, then pay ₹1,000 a month with no commission.
 
 The name *ilaka* is the Hindi/Urdu word for **neighbourhood** or **territory**, the few
 streets you actually live in.
