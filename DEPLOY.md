@@ -114,14 +114,13 @@ actually changing.
 
 ## One thing that is NOT done yet
 
-**Pricing is published but not chargeable.**
-`pricing.html` shows ₹1,000 a month after 3 free months. Get CA confirmation before
-the first subscription is charged. No billing exists in the app yet.
+**No organiser can be charged yet.**
+Get CA confirmation before the first subscription is charged. No billing exists in the app yet.
+Prices are shown in the app when someone applies to host, not on this site.
 
 ---
 
 ## Where the content comes from
 
-- Prices follow **The Ilaka Bible**, section 6.
 - The landing page was authored at `ilaka-docs/website/` and copied here. Those
   two copies will drift; pick one as canonical when you get a chance.

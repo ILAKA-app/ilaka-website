@@ -29,7 +29,6 @@ Two layers live here:
 | File | Purpose |
 |---|---|
 | `index.html` | Landing page + waitlist |
-| `pricing.html` | Pricing / Products & Services |
 | `terms.html` | Terms & Conditions (interim — not lawyer-reviewed) |
 | `privacy.html` | Privacy Policy (DPDP Act framing) |
 | `refunds.html` | Refund & Cancellation Policy |
@@ -68,11 +67,11 @@ Apps Script stopgap — both superseded now that the real backend is deployed.)
   Bump when the text actually changes.
 - **CA confirmation** is still needed before the first subscription is charged.
 
-## Pricing follows The Ilaka Bible
+## No prices on this site
 
-Every organiser gets 3 months free, then pays ₹1,000 a month, with no commission (Bible section 6;
-CEO decision, 24 December 2026). The price appears in `pricing.html`, `terms.html` section 3, the
-`index.html` FAQ (text and JSON-LD) and `llms.txt`. Change all of them together.
+Decided 24 December 2026: organiser pricing is not published here. Hosts see it in the app when
+they apply (`apps/webapp/src/app/apply` in `ILAKA-app/ilaka`). `/pricing.html` redirects to the
+homepage so old links keep working.
 
 ## Preview locally
 
