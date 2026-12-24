@@ -1,3 +1,7 @@
+> **New work happens in [`ILAKA-app/ilaka`](https://github.com/ILAKA-app/ilaka), not here.** Ilaka is one repository, and the site's source is `apps/site` there. We are building the web app only. The Expo mobile app (`ilaka-mobile`) is not being built for now.
+>
+> The deployment notes below may be out of date, and they do not agree with each other. Confirm the current deploy source in Vercel before relying on them, and ask before changing how the site deploys.
+
 # ilaka.co.in — public marketing site
 
 > **Migration in progress.** This site's source is also mirrored at
