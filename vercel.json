@@ -1,4 +1,7 @@
 {
+  "redirects": [
+    { "source": "/pricing.html", "destination": "/", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/e/:id", "destination": "/event.html" }
   ]

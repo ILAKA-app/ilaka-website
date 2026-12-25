@@ -29,7 +29,6 @@ Two layers live here:
 | File | Purpose |
 |---|---|
 | `index.html` | Landing page + waitlist |
-| `pricing.html` | Pricing / Products & Services |
 | `terms.html` | Terms & Conditions (interim — not lawyer-reviewed) |
 | `privacy.html` | Privacy Policy (DPDP Act framing) |
 | `refunds.html` | Refund & Cancellation Policy |
@@ -63,21 +62,16 @@ Apps Script stopgap — both superseded now that the real backend is deployed.)
   (`docs/10-plans/PRODUCTION_READINESS.md`), but the mailbox still needs creating.
 - **Terms & Privacy** — interim wording, not lawyer-reviewed. See the comment at
   the top of `terms.html`.
-- **Legal-page "Last updated" dates** — privacy/refunds are 9 July 2026 (when
-  they were written); terms is 19 August 2026 (subscription-band clause added).
+- **Legal-page "Last updated" dates** — privacy is 9 July 2026;
+  terms and refunds are 24 December 2026 (pricing change).
   Bump when the text actually changes.
-- **CA confirmation on roster-indexed subscriptions is outstanding** (CR-003a,
-  PRD Open Question Q7). The bands are published here, but per CR-003 *no
-  subscription may be charged until that confirmation is in hand.*
-- **ILK-BOD-01 has not been reissued to the CA** with the roster tiers.
+- **CA confirmation** is still needed before the first subscription is charged.
 
-## Pricing is derived, not authored
+## No prices on this site
 
-`pricing.html` mirrors `ILK-BOD-01` (Business Overview) §3.1–3.5 in the
-`ilaka-docs` repo, as amended by **CR-003a — roster-indexed subscription tiers**
-(approved 16 August 2026). Do not edit prices here directly: change the baseline
-document, then mirror it. The `terms.html` subscription clause exists to satisfy
-CR-003 §6.3 (tier changes must be transparent and pre-notified).
+Decided 24 December 2026: organiser pricing is not published here. Hosts see it in the app when
+they apply (`apps/webapp/src/app/apply` in `ILAKA-app/ilaka`). `/pricing.html` redirects to the
+homepage so old links keep working.
 
 ## Preview locally
 
