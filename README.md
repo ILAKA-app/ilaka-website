@@ -48,8 +48,8 @@ Earlier signups stay in the backend's `waitlist_signups` table; read them with
 - **Registered office address** — pages show `Hyderabad, Telangana, India`.
   Replace with the full street address once the CA confirms it.
 - **CIN** — incorporation pending; add to `terms.html` once issued.
-- **`support@ilaka.co.in` mailbox** — the decided support address
-  (`docs/10-plans/PRODUCTION_READINESS.md`), but the mailbox still needs creating.
+- **Contact address** is `admin@ilaka.co.in` on every page (CEO, 28 December 2026).
+  `support@ilaka.co.in` has no mailbox, so do not use it.
 - **Terms & Privacy** — interim wording, not lawyer-reviewed. See the comment at
   the top of `terms.html`.
 - **Legal-page "Last updated" dates**: privacy, terms and refunds are 28 December 2026.
