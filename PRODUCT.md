@@ -13,11 +13,9 @@ see their plan when they apply to host, never on this site.
 The name *ilaka* is the Hindi/Urdu word for **neighbourhood** or **territory**, the few
 streets you actually live in.
 
-**This site is a pre-launch / waitlist landing.** The app is under construction and the beta
-launches hyperlocal in **Sainikpuri, Hyderabad**, then expands neighbourhood by neighbourhood.
-The site's job: explain both sides of Ilaka clearly, make it feel energetic and close-by, and
-capture waitlist signups with enough signal (organiser vs. neighbour) to tell the founders who
-is showing up.
+**This site is the landing page for the open web beta**, hyperlocal in **Sainikpuri, Hyderabad**,
+then expanding neighbourhood by neighbourhood. The site's job: explain both sides of Ilaka clearly,
+make it feel energetic and close-by, and send people into the app with the "Touch grass" button.
 
 ## Users
 
@@ -28,9 +26,6 @@ is showing up.
   nearby, this week, without joining ten group chats to find it.
 - **The Parent** (30–50): looking for tuitions, music, dance, or sport for their child; trust
   and proximity matter.
-
-The waitlist lets a visitor self-identify as **"I run a business/class"** or **"I'm looking
-for things to do"**, and the success copy adapts to which they picked.
 
 ## Brand voice
 

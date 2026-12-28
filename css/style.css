@@ -346,3 +346,17 @@ footer.site .foot-bottom {
   .event-actions { flex-direction: column; }
   .btn { width: 100%; }
 }
+
+/* "Touch grass": a turf button with blades that sway. CSS only. */
+nav.main a.nav-cta{position:relative;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath fill='%235FAE35' d='M0 12L2 4l2 8 1-11 4 11 2-7 2 7 3-12 2 12 3-8 1 8 1-5 1 5z'/%3E%3C/svg%3E") repeat-x left bottom,#86D256;color:#1C1710;border:2.5px solid #1C1710;border-radius:10px;box-shadow:4px 4px 0 #24561A}
+nav.main a.nav-cta:hover{color:#1C1710;transform:translate(-2px,-2px);box-shadow:6px 6px 0 #24561A}
+nav.main a.nav-cta::before,nav.main a.nav-cta::after{content:"";position:absolute;left:5px;right:5px;bottom:calc(100% - 1px);height:12px;pointer-events:none;transform-origin:50% 100%;animation:sway 2.4s ease-in-out infinite alternate}
+nav.main a.nav-cta::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath fill='%232F7D22' d='M0 12L2 4l2 8 1-11 4 11 2-7 2 7 3-12 2 12 3-8 1 8 1-5 1 5z'/%3E%3C/svg%3E") repeat-x}
+nav.main a.nav-cta::after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath fill='%2386D256' d='M0 12L2 4l2 8 1-11 4 11 2-7 2 7 3-12 2 12 3-8 1 8 1-5 1 5z'/%3E%3C/svg%3E") repeat-x;background-position:11px 3px;height:9px;animation-duration:1.7s;animation-direction:alternate-reverse}
+nav.main a.nav-cta:hover::before,nav.main a.nav-cta:hover::after{animation-duration:.7s}
+@keyframes sway{from{transform:skewX(-14deg)}to{transform:skewX(14deg)}}
+@media (prefers-reduced-motion: reduce){
+  nav.main a.nav-cta{transition:none}
+  nav.main a.nav-cta:hover{transform:none}
+  nav.main a.nav-cta::before,nav.main a.nav-cta::after{animation:none}
+}
