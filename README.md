@@ -21,7 +21,7 @@ Two layers live here:
   fonts are self-hosted from `assets/fonts/` (SIL OFL 1.1, licences alongside), so
   the page makes no third-party requests.
   See [`DESIGN.md`](DESIGN.md) and [`PRODUCT.md`](PRODUCT.md) for brand and voice.
-- **The legal pages** — required for Razorpay activation. Simpler layout sharing
+- **The legal pages.** Simpler layout sharing
   `css/style.css`, themed to the same palette and fonts.
 
 ## Pages
@@ -30,11 +30,11 @@ Two layers live here:
 |---|---|
 | `index.html` | Landing page |
 | `terms.html` | Terms & Conditions (interim — not lawyer-reviewed) |
-| `privacy.html` | Privacy Policy (DPDP Act framing) |
+| `privacy.html` | Privacy Policy (interim, not lawyer-reviewed) |
 | `refunds.html` | Refund & Cancellation Policy |
 | `contact.html` | Contact Us |
 | `shipping.html` | Shipping Policy (digital goods only) |
-| `event.html` | Public listing page, served at `/e/:id` via the `vercel.json` rewrite. Fetches `GET /api/v1/listings/:id` client-side and shows the photo, title, next dates, locality, organiser and a Free/price badge, with "Open in ILAKA" (`ilaka://listings/:id`) and "Get the app" (`/app`) buttons. |
+| `/e/:id` | No page: `vercel.json` redirects old shared links to `app.ilaka.co.in/e/:id` |
 
 ## Opening the app
 
@@ -48,13 +48,13 @@ Earlier signups stay in the backend's `waitlist_signups` table; read them with
 - **Registered office address** — pages show `Hyderabad, Telangana, India`.
   Replace with the full street address once the CA confirms it.
 - **CIN** — incorporation pending; add to `terms.html` once issued.
-- **`support@ilaka.co.in` mailbox** — the decided support address
-  (`docs/10-plans/PRODUCTION_READINESS.md`), but the mailbox still needs creating.
+- **Contact address** is `admin@ilaka.co.in` on every page (CEO, 28 December 2026).
+  `support@ilaka.co.in` has no mailbox, so do not use it.
 - **Terms & Privacy** — interim wording, not lawyer-reviewed. See the comment at
   the top of `terms.html`.
-- **Legal-page "Last updated" dates** — privacy is 9 July 2026;
-  terms and refunds are 24 December 2026 (pricing change).
+- **Legal-page "Last updated" dates**: privacy, terms and refunds are 28 December 2026.
   Bump when the text actually changes.
+- **Grievance Officer**: Ambarish Iyengar (Contact and Privacy pages), named by the CEO on 28 December 2026.
 - **CA confirmation** is still needed before the first subscription is charged.
 
 ## No prices on this site
