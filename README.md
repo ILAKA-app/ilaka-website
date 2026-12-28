@@ -54,7 +54,7 @@ Earlier signups stay in the backend's `waitlist_signups` table; read them with
   the top of `terms.html`.
 - **Legal-page "Last updated" dates**: privacy, terms and refunds are 28 December 2026.
   Bump when the text actually changes.
-- **Grievance Officer**: not named on the site yet. Needs a name from the CEO.
+- **Grievance Officer**: Ambarish Iyengar (Contact and Privacy pages), named by the CEO on 28 December 2026.
 - **CA confirmation** is still needed before the first subscription is charged.
 
 ## No prices on this site
